@@ -13,16 +13,16 @@ The best pipeline obtains a public score of 0.7795 (ROC-AUC) in the leaderboard 
    conda activate home-credit-default-risk
    ```
 3. **Configure the pipeline:**
-   - Create a file `src/conf/config.yaml` to set data paths, feature lists, and pipeline options.
+   - Create a file `src/conf/config.yaml` to set data paths, feature lists, and pipeline options. Otherwise, you can use the existing config files in the same directory. 
 4. **Run the framework:**
-   - Full model evaluation:
+   - Model evaluation:
      ```sh
      python src/main.py --op eval --conf conf/config.yaml
      ```
    - Generate submission file:
      ```sh
      python src/main.py --op gen_sub --conf conf/config.yaml
-     ```eval
+     ```
 
 ## Usage
 - **Configurable pipeline:** All major steps (feature engineering, imputation, balancing, normalization, model selection) are controlled via `config.yaml`.
