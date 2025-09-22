@@ -1,0 +1,20 @@
+# Example configuration for Home Credit ML Framework
+main_config:
+  data_dir: "/home/julio/Dataset/home-credit-default-risk"
+  target_col: "TARGET"
+  id_col: "SK_ID_CURR"
+  ext_id_cols: [SK_ID_BUREAU, SK_ID_PREV]
+  exp_name: "multi_temp_agg_desc"
+  sample_suffix: ""
+
+pipeline_config:
+  temporal_ms: true
+  balancing: false
+  imputation: "baseline"
+  normalization: true
+  add_domain_features: true
+  model: ["logistic_regression", "lightgbm"]
+  random_state: 42
+  feature_selection:
+    thresh_num: 0.009
+    thresh_cat: 50
